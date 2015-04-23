@@ -1,0 +1,1 @@
+[Reference install ubuntu machine](http://ubuntu-tricks.com/compile-and-install-asterisk-11-3-0-on-ubuntu-server/)
