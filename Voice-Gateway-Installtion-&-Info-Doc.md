@@ -273,3 +273,4 @@ Custom ringtone : http://www.voip-info.org/wiki/view/Asterisk+cmd+MusicOnHold		h
 
 Copy file from one server to another server : 								http://www.unixmen.com/nfs-server-installation-and-configuration-in-centos-6-3-rhel-6-3-and-scientific-linux-6-3/
 
+Download Link : [Download Doc](https://github.com/leebalaji1234/voiceprotocol/blob/master/public/Asterisk%20Documentation%20ups.docx)
