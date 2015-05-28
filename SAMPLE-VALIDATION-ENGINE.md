@@ -298,3 +298,26 @@
     $.validationEngineLanguage.newLang();
     
 })(jQuery);
+
+
+PHP : 
+
+<?php
+$arr[0] = $_GET['fieldId'];
+$arr[1] =false;
+if($_GET['action'] == 'campaign' && !empty($_GET['campaign'])){
+
+
+require_once dirname(__FILE__).'/libs/db_connect.php';
+$query= 'SELECT * FROM `campaigns` WHERE camp_name = "'.$_GET['campaign'].'"';			
+$stmt = $con->prepare( $query );	
+$stmt->execute();
+$row = $stmt->fetch(PDO::FETCH_ASSOC);
+
+ 
+	if(empty($row['campname'])){
+	$arr[1] = true;
+	}
+}
+echo json_encode($arr);exit;
+?>
