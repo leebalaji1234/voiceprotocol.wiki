@@ -3,6 +3,7 @@
 
 **Asetrisk Installation:**
  * cd /usr/src
+ * wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-11-current.tar.gz
  * yum update -y
  * sed -i s/SELINUX=enforcing/SELINUX=disabled/g /etc/selinux/config
  * reboot
