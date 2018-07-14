@@ -11,6 +11,8 @@ make menuselect
 make clean && make distclean *./configure --disable-asteriskssl --libdir=/usr/lib64 --with-bluetooth 
 apt-get install bluetooth bluez
 sudo apt-get install libbluetooth-dev
- 
+make 
+make install
+make samples 
 
 
