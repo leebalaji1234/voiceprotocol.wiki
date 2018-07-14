@@ -6,6 +6,7 @@ wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-13-current.ta
 tar xvf asterisk-13-current.tar.gz
 cd asterisk-13*/ 
 ./configure
+make menuselect 
 
  
 
