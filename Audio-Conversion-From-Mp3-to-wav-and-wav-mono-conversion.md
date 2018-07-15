@@ -1,3 +1,6 @@
+# Library installs
+* sudo apt-get install mpg123
+
 /usr/bin/mpg123 –w /home/barumugam/mari.wav /home/barumugam/mari.mp3
 
 **16bit - 8khz -mono audio file conversion**
