@@ -1,5 +1,6 @@
 # Library installs
 * sudo apt-get install mpg123
+* sudo apt-get install sox
 
 /usr/bin/mpg123 –w /home/barumugam/mari.wav /home/barumugam/mari.mp3
 
